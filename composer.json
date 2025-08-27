@@ -1,0 +1,53 @@
+{
+  "name": "idevelopthings/teststaticsite",
+  "description": "description",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Sam",
+      "email": "email@example.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "IDevelopThings\\TestStaticSite\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": "~8.4.0",
+    "illuminate/collections": "^12.26",
+    "illuminate/container": "^12.26",
+    "illuminate/filesystem": "^12.26",
+    "illuminate/support": "^12.26",
+    "illuminate/view": "^12.26",
+    "league/commonmark": "^2.8",
+    "michelf/php-markdown": "^1.9",
+    "mnapoli/front-yaml": "^2.0",
+    "spatie/yaml-front-matter": "^2.0",
+    "symfony/console": "^7.2",
+    "symfony/finder": "^7.2",
+    "symfony/process": "^7.2",
+    "symfony/var-dumper": "^7.2",
+    "symfony/yaml": "^7.2",
+    "torchlight/torchlight-commonmark": "^0.6",
+    "vlucas/phpdotenv": "^5.4"
+  },
+  "config": {
+    "sort-packages": true,
+    "preferred-install": "dist",
+    "optimize-autoloader": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "require-dev": {
+    "pestphp/pest": "^4.0"
+  }
+}
